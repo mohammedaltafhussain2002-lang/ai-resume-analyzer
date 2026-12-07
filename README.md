@@ -1,4 +1,4 @@
-# AI Resume Analyzer
+# AI Resume Analyser
 
 A beginner-friendly Python + Streamlit project that compares a PDF resume with a job description.
 
@@ -21,7 +21,7 @@ A beginner-friendly Python + Streamlit project that compares a PDF resume with a
 ## Application Screenshots
 
 ### Homepage
-![AI Resume Analyzer Homepage](screenshots/homepage.png)
+![AI Resume Analyser Homepage](screenshots/homepage.png)
 
 ### Resume Analysis Results
 ![Resume Analysis Results](screenshots/analysis-results.png)
@@ -90,16 +90,16 @@ A beginner-friendly Python + Streamlit project that compares a PDF resume with a
 ### Option B: Git commands
 
 1. Install Git and sign in to GitHub in your browser.
-2. Create an empty repository named `ai-resume-analyzer` on GitHub.
+2. Create an empty repository named `ai-resume-analyser` on GitHub.
 3. Open this project folder in VS Code.
 4. Run:
 
    ```bash
    git init
    git add .
-   git commit -m "Initial AI Resume Analyzer project"
+   git commit -m "Initial AI Resume Analyser project"
    git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/ai-resume-analyzer.git
+   git remote add origin https://github.com/YOUR-USERNAME/ai-resume-analyser.git
    git push -u origin main
    ```
 
@@ -107,6 +107,6 @@ A beginner-friendly Python + Streamlit project that compares a PDF resume with a
 
 ## Resume description
 
-**AI Resume Analyzer | Python, Streamlit, NLP, scikit-learn**
+**AI Resume Analyser | Python, Streamlit, NLP, Git, scikit-learn**
 
 Developed a web-based resume analysis tool that extracts text from PDF resumes, identifies skills, compares candidate profiles with job descriptions using TF-IDF cosine similarity, and generates a downloadable analysis report.
